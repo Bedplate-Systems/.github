@@ -8,6 +8,7 @@ Bedplate Systems develops programming languages and engineering tools for native
 | --- | --- |
 | [Kerfettle](https://github.com/Bedplate-Systems/kerfettle) | Scalar CPU compiler, LLVM code generation and C interoperability |
 | [Kerfettle benchmarks](https://github.com/Bedplate-Systems/kerfettle-benchmarks) | Reproducible measurements and independent correctness checks |
+| [Kerfettle for VS Code](https://github.com/Bedplate-Systems/kerfettle-vscode/releases/latest) | Installable VSIX with syntax highlighting, completion and compiler diagnostics |
 
 Language changes start with a specification. Native examples and C callers exercise the compiler. Performance results need a reference implementation, toolchain versions and raw measurements.
 
